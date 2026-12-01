@@ -1,3 +1,5 @@
+> **Split.** Musicgen and MAGNeT now have their own extensions, each in its own process and with its own page: [tts_webui_extension.musicgen](https://github.com/rsxdalv/tts_webui_extension.musicgen) and [tts_webui_extension.magnet](https://github.com/rsxdalv/tts_webui_extension.magnet). This package keeps the old two-tab Gradio page and is no longer in the extension list.
+
 # Extension adapter for Audiocraft
 
 License - the source code within this repository is licensed under the MIT license.

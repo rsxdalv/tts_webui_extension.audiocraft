@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tts_webui_extension.audiocraft"
-version = "0.0.6"
+version = "0.0.7"
 description = "Audiocraft provides MusicGen and MAGNeT models for high-quality music and audio generation"
 authors = [
     {name = "rsxdalv"}
@@ -26,9 +26,6 @@ Homepage = "https://github.com/rsxdalv/tts_webui_extension.audiocraft"
 
 [tool.setuptools]
 include-package-data = true
-
-[tool.setuptools.package-data]
-"tts_webui_extension.audiocraft" = ["ui/*.json", "ui/*.js"]
 
 [tool.setuptools.packages.find]
 # This will find all namespace packages automatically
